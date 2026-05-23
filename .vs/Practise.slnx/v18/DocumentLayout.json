@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\msine\\OneDrive\\Desktop\\C#_Learning\\Practise\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F708EB2F-F8F9-466C-B919-8193B7CD7AFE}|Practise\\Practise.csproj|c:\\users\\msine\\onedrive\\desktop\\c#_learning\\practise\\practise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F708EB2F-F8F9-466C-B919-8193B7CD7AFE}|Practise\\Practise.csproj|solutionrelative:practise\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\msine\\OneDrive\\Desktop\\C#_Learning\\Practise\\Practise\\Program.cs",
+              "RelativeDocumentMoniker": "Practise\\Program.cs",
+              "ToolTip": "C:\\Users\\msine\\OneDrive\\Desktop\\C#_Learning\\Practise\\Practise\\Program.cs",
+              "RelativeToolTip": "Practise\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T09:13:04.096Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
